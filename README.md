@@ -6,9 +6,12 @@ This project demonstrates the successful installation, configuration, and integr
 
 The following screenshots confirm that Elasticsearch, Logstash, and Kibana were installed and running correctly. The output shows that each service was active during the project's testing phase.
 
-- **Elasticsearch**  
+- **Elasticsearch** 
+![alt text](image.png) 
 - **Logstash**  
+![alt text](image-1.png)
 - **Kibana**  
+![alt text](image-2.png)
 
 ## 2. Logstash Configuration Details
 
@@ -34,7 +37,7 @@ output {
 }
 ```
 
-Snort Configuration (snort.conf)
+### Snort Configuration (snort.conf)
 ```ruby
 input {
   file {
@@ -52,7 +55,7 @@ output {
   }
 }
 ```
-Zeek Configuration (zeek.conf)
+### Zeek Configuration (zeek.conf)
 ```ruby
 input {
   file {
@@ -70,7 +73,7 @@ output {
   }
 }
 ```
-3. Kibana Dashboards and Visualizations
+### 3. Kibana Dashboards and Visualizations
 After configuring Logstash, data views were created in Kibana to make the logs readable. A dashboard was then built to visualize the data and confirm that the tools were properly monitoring network traffic.
 
 The following screenshots show that logs from test traffic (an Nmap scan and an EICAR download) were successfully captured and displayed in the dashboards.
