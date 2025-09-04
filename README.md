@@ -6,11 +6,13 @@ This project demonstrates the successful installation, configuration, and integr
 
 The following screenshots confirm that Elasticsearch, Logstash, and Kibana were installed and running correctly. The output shows that each service was active during the project's testing phase.
 
-- **Elasticsearch** 
+**Elasticsearch** 
 ![alt text](image.png) 
-- **Logstash**  
+
+**Logstash**  
 ![alt text](image-1.png)
-- **Kibana**  
+
+**Kibana**  
 ![alt text](image-2.png)
 
 ## 2. Logstash Configuration Details
@@ -78,4 +80,5 @@ After configuring Logstash, data views were created in Kibana to make the logs r
 
 The following screenshots show that logs from test traffic (an Nmap scan and an EICAR download) were successfully captured and displayed in the dashboards.
 
-Security Operations Dashboard
+**Security Operations Dashboard**
+![alt text](image-3.png)
