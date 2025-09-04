@@ -32,9 +32,10 @@ output {
     index => "suricata-%{+YYYY.MM.dd}"
   }
 }
+```
+
 Snort Configuration (snort.conf)
-ruby
-Copy code
+```ruby
 input {
   file {
     type => "snort"
@@ -50,9 +51,9 @@ output {
     index => "snort-%{+YYYY.MM.dd}"
   }
 }
+```
 Zeek Configuration (zeek.conf)
-ruby
-Copy code
+```ruby
 input {
   file {
     type => "zeek"
@@ -68,6 +69,7 @@ output {
     index => "zeek-%{+YYYY.MM.dd}"
   }
 }
+```
 3. Kibana Dashboards and Visualizations
 After configuring Logstash, data views were created in Kibana to make the logs readable. A dashboard was then built to visualize the data and confirm that the tools were properly monitoring network traffic.
 
